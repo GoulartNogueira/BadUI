@@ -91,3 +91,10 @@ Feel free to [contribute](https://github.com/GoulartNogueira/BadUI/pulls) with y
 <a href="./CatchLogin" target="_blank">![Catch Login](./CatchLogin/catch.gif)</a>
 
 ---
+
+## 11. One Volume Slider for the Whole World (by [Yorben Vander Sleyen](https://github.com/Yvsleyen00941))
+- [Source code](https://github.com/Yvsleyen00941/world-volume)
+### - [Live Interactive Example!!!](https://yorben.me/volume/)
+<a href="https://yorben.me/volume/" target="_blank">![One Volume Slider for the Whole World](https://raw.githubusercontent.com/Yvsleyen00941/world-volume/main/docs/volume.jpg)</a>
+
+---
